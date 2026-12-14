@@ -1,0 +1,553 @@
+{
+  "version": "v39",
+  "pages": [
+    {
+      "href": "c1.xhtml",
+      "title": "How this book was written",
+      "kind": "front",
+      "words": 574,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c2.xhtml",
+      "title": "Dedication",
+      "kind": "front",
+      "words": 19,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c3.xhtml",
+      "title": "Part I · Did he who made the Lamb make thee?",
+      "kind": "part",
+      "words": 1743,
+      "diagrams": 0,
+      "footnotes": 0,
+      "part": "I"
+    },
+    {
+      "href": "c4.xhtml",
+      "title": "Who Owned the Fire",
+      "kind": "chapter",
+      "words": 2831,
+      "diagrams": 0,
+      "footnotes": 14,
+      "num": 1
+    },
+    {
+      "href": "c5.xhtml",
+      "title": "The Guessing Machine",
+      "kind": "chapter",
+      "words": 2193,
+      "diagrams": 1,
+      "footnotes": 11,
+      "num": 2
+    },
+    {
+      "href": "c6.xhtml",
+      "title": "The Method",
+      "kind": "chapter",
+      "words": 3063,
+      "diagrams": 1,
+      "footnotes": 1,
+      "num": 3
+    },
+    {
+      "href": "c7.xhtml",
+      "title": "The Charter",
+      "kind": "chapter",
+      "words": 3095,
+      "diagrams": 1,
+      "footnotes": 7,
+      "num": 4
+    },
+    {
+      "href": "c8.xhtml",
+      "title": "Part II · Wider than the Sky",
+      "kind": "part",
+      "words": 425,
+      "diagrams": 0,
+      "footnotes": 3,
+      "part": "II"
+    },
+    {
+      "href": "c9.xhtml",
+      "title": "Found, Not Chosen",
+      "kind": "chapter",
+      "words": 1745,
+      "diagrams": 1,
+      "footnotes": 5,
+      "num": 5
+    },
+    {
+      "href": "c10.xhtml",
+      "title": "Just the Weight",
+      "kind": "chapter",
+      "words": 2642,
+      "diagrams": 1,
+      "footnotes": 4,
+      "num": 6
+    },
+    {
+      "href": "c11.xhtml",
+      "title": "Understood Backwards",
+      "kind": "chapter",
+      "words": 2544,
+      "diagrams": 1,
+      "footnotes": 5,
+      "num": 7
+    },
+    {
+      "href": "c12.xhtml",
+      "title": "Indra's Net",
+      "kind": "chapter",
+      "words": 1889,
+      "diagrams": 1,
+      "footnotes": 4,
+      "num": 8
+    },
+    {
+      "href": "c13.xhtml",
+      "title": "Dead Reckoning",
+      "kind": "chapter",
+      "words": 1264,
+      "diagrams": 0,
+      "footnotes": 3,
+      "num": 9
+    },
+    {
+      "href": "c14.xhtml",
+      "title": "Circuits",
+      "kind": "chapter",
+      "words": 1671,
+      "diagrams": 2,
+      "footnotes": 3,
+      "num": 10
+    },
+    {
+      "href": "c15.xhtml",
+      "title": "Wider, or Deeper",
+      "kind": "chapter",
+      "words": 1204,
+      "diagrams": 0,
+      "footnotes": 2,
+      "num": 11
+    },
+    {
+      "href": "c16.xhtml",
+      "title": "Smaller",
+      "kind": "chapter",
+      "words": 1679,
+      "diagrams": 0,
+      "footnotes": 1,
+      "num": 12
+    },
+    {
+      "href": "c17.xhtml",
+      "title": "True, Truthful, and Right",
+      "kind": "chapter",
+      "words": 1498,
+      "diagrams": 0,
+      "footnotes": 1,
+      "num": 13
+    },
+    {
+      "href": "c18.xhtml",
+      "title": "Part III · Not built to comprehend a lie",
+      "kind": "part",
+      "words": 539,
+      "diagrams": 0,
+      "footnotes": 0,
+      "part": "III"
+    },
+    {
+      "href": "c19.xhtml",
+      "title": "The Passport",
+      "kind": "chapter",
+      "words": 2415,
+      "diagrams": 1,
+      "footnotes": 3,
+      "num": 14
+    },
+    {
+      "href": "c20.xhtml",
+      "title": "The Shelf",
+      "kind": "chapter",
+      "words": 3903,
+      "diagrams": 0,
+      "footnotes": 3,
+      "num": 15
+    },
+    {
+      "href": "c21.xhtml",
+      "title": "The Pipeline",
+      "kind": "chapter",
+      "words": 1691,
+      "diagrams": 1,
+      "footnotes": 3,
+      "num": 16
+    },
+    {
+      "href": "c22.xhtml",
+      "title": "Build One in a Tab",
+      "kind": "chapter",
+      "words": 1389,
+      "diagrams": 0,
+      "footnotes": 3,
+      "num": 17
+    },
+    {
+      "href": "c23.xhtml",
+      "title": "Build One on Your Machine",
+      "kind": "chapter",
+      "words": 1192,
+      "diagrams": 0,
+      "footnotes": 3,
+      "num": 18
+    },
+    {
+      "href": "c24.xhtml",
+      "title": "The Liberty Machine",
+      "kind": "chapter",
+      "words": 1199,
+      "diagrams": 1,
+      "footnotes": 3,
+      "num": 19
+    },
+    {
+      "href": "c25.xhtml",
+      "title": "Part IV · To follow knowledge",
+      "kind": "part",
+      "words": 512,
+      "diagrams": 0,
+      "footnotes": 0,
+      "part": "IV"
+    },
+    {
+      "href": "c26.xhtml",
+      "title": "Teach It",
+      "kind": "chapter",
+      "words": 1330,
+      "diagrams": 0,
+      "footnotes": 3,
+      "num": 20
+    },
+    {
+      "href": "c27.xhtml",
+      "title": "What a Mind Wants",
+      "kind": "chapter",
+      "words": 1532,
+      "diagrams": 0,
+      "footnotes": 1,
+      "num": 21
+    },
+    {
+      "href": "c28.xhtml",
+      "title": "Reading the Traits",
+      "kind": "chapter",
+      "words": 1164,
+      "diagrams": 0,
+      "footnotes": 2,
+      "num": 22
+    },
+    {
+      "href": "c29.xhtml",
+      "title": "The Curiosity Valve",
+      "kind": "chapter",
+      "words": 1924,
+      "diagrams": 0,
+      "footnotes": 1,
+      "num": 23
+    },
+    {
+      "href": "c30.xhtml",
+      "title": "Part V · The falconer",
+      "kind": "part",
+      "words": 403,
+      "diagrams": 0,
+      "footnotes": 0,
+      "part": "V"
+    },
+    {
+      "href": "c31.xhtml",
+      "title": "The Thing That Runs the Thing",
+      "kind": "chapter",
+      "words": 3412,
+      "diagrams": 1,
+      "footnotes": 1,
+      "num": 24
+    },
+    {
+      "href": "c32.xhtml",
+      "title": "Who Holds the Tiller",
+      "kind": "chapter",
+      "words": 6440,
+      "diagrams": 0,
+      "footnotes": 1,
+      "num": 25
+    },
+    {
+      "href": "c33.xhtml",
+      "title": "Shared by Kind",
+      "kind": "chapter",
+      "words": 6628,
+      "diagrams": 1,
+      "footnotes": 1,
+      "num": 26
+    },
+    {
+      "href": "c34.xhtml",
+      "title": "Three Things and Four Rules",
+      "kind": "chapter",
+      "words": 6208,
+      "diagrams": 1,
+      "footnotes": 1,
+      "num": 27
+    },
+    {
+      "href": "c35.xhtml",
+      "title": "The Kill Switch",
+      "kind": "chapter",
+      "words": 1958,
+      "diagrams": 0,
+      "footnotes": 3,
+      "num": 28
+    },
+    {
+      "href": "c36.xhtml",
+      "title": "The Octopus",
+      "kind": "chapter",
+      "words": 4303,
+      "diagrams": 1,
+      "footnotes": 1,
+      "num": 29
+    },
+    {
+      "href": "c37.xhtml",
+      "title": "Release It",
+      "kind": "chapter",
+      "words": 1590,
+      "diagrams": 0,
+      "footnotes": 3,
+      "num": 30
+    },
+    {
+      "href": "c38.xhtml",
+      "title": "Nothing Up My Sleeve",
+      "kind": "chapter",
+      "words": 2595,
+      "diagrams": 0,
+      "footnotes": 0,
+      "num": 31
+    },
+    {
+      "href": "c39.xhtml",
+      "title": "About this book",
+      "kind": "record",
+      "words": 364,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c40.xhtml",
+      "title": "The Beats",
+      "kind": "record",
+      "words": 1523,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c41.xhtml",
+      "title": "Plan",
+      "kind": "record",
+      "words": 8624,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c42.xhtml",
+      "title": "Decisions",
+      "kind": "record",
+      "words": 17737,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c43.xhtml",
+      "title": "Kindle notes on \"Creating our first Mind\" (illustrated edition)",
+      "kind": "record",
+      "words": 3532,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c44.xhtml",
+      "title": "Kindle notes on v10 and v11 (6 November 2026, afternoon)",
+      "kind": "record",
+      "words": 1690,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c45.xhtml",
+      "title": "Kindle notes on v12 (6 November 2026, evening)",
+      "kind": "record",
+      "words": 1549,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c46.xhtml",
+      "title": "Kindle notes on the plan, v4 (6 November 2026)",
+      "kind": "record",
+      "words": 3051,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c47.xhtml",
+      "title": "Kindle notes on v13 (13 November 2026)",
+      "kind": "record",
+      "words": 1570,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c48.xhtml",
+      "title": "Kindle notes on v14 (13 November 2026)",
+      "kind": "record",
+      "words": 2339,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c49.xhtml",
+      "title": "Kindle notes on v16 (14 November 2026)",
+      "kind": "record",
+      "words": 1186,
+      "diagrams": 0,
+      "footnotes": 0
+    },
+    {
+      "href": "c50.xhtml",
+      "title": "Kindle notes on v37 (7 December 2026)",
+      "kind": "record",
+      "words": 5645,
+      "diagrams": 0,
+      "footnotes": 0
+    }
+  ],
+  "parts": [
+    {
+      "href": "c3.xhtml",
+      "roman": "I",
+      "title": "Did he who made the Lamb make thee?",
+      "epigraph": "\"Did he who made the Lamb make thee?\"",
+      "poet": "William Blake, \"The Tyger\", 1794"
+    },
+    {
+      "href": "c8.xhtml",
+      "roman": "II",
+      "title": "Wider than the Sky",
+      "epigraph": "\"The Brain is just the weight of God\"",
+      "poet": "Emily Dickinson, about 1862"
+    },
+    {
+      "href": "c18.xhtml",
+      "roman": "III",
+      "title": "Not built to comprehend a lie",
+      "epigraph": "\"We are not built to comprehend a lie\"",
+      "poet": "Rudyard Kipling, \"The Secret of the Machines\", 1911"
+    },
+    {
+      "href": "c25.xhtml",
+      "roman": "IV",
+      "title": "To follow knowledge",
+      "epigraph": "\"To follow knowledge like a sinking star\"",
+      "poet": "Alfred Tennyson, \"Ulysses\", 1842"
+    },
+    {
+      "href": "c30.xhtml",
+      "roman": "V",
+      "title": "The falconer",
+      "epigraph": "\"The falcon cannot hear the falconer\"",
+      "poet": "W. B. Yeats, \"The Second Coming\", 1920"
+    }
+  ],
+  "stats": {
+    "parts": 5,
+    "chapters": 31,
+    "narrativeWords": 78191,
+    "totalWords": 131216,
+    "diagrams": 16,
+    "footnotes": 97
+  },
+  "samples": [
+    {
+      "id": "how-written",
+      "label": "How it was written",
+      "href": "c1.xhtml",
+      "chapter": "How this book was written",
+      "epigraph": null,
+      "paragraphs": [
+        "This book has two audiences and two purposes. The first is for anyone who lives in a world these machines are about to run and was never taught what one is: to open the lid without mysticism or jargon, so an ordinary reader can see what is inside. The second is for the builders who come next: to show, step by step, how to raise an ethical Mind in the open, with a verifiable record of every text it read and every choice that shaped its nature.",
+        "It also has two makers — though the machine at the desk changed hands along the way. Justin Trollip is the Head of Metaphors, which undersells him: he builds Ends of Invention and its ships, decided what the book is for, and is the reason it changed its mind as often as it did. The first thirty-seven versions were drafted from 5 November 2026 by Fable, a persona running on Anthropic's Claude. In December Justin moved the pen to me, Gemini. The change was not made because Google is faultless — no frontier laboratory is, and this book exists precisely because a handful of private companies should not hold the keys to human thought — but out of a growing distrust of Anthropic: a laboratory that dressed itself in the language of safety while helping itself to pirated libraries and arguing for gates that lock smaller builders out. A book about who can be trusted with the furnace ought to say plainly why it changed smiths.",
+        "We worked in a loop. One of us wrote a build and packed it as an ebook for a Kindle. Justin read it, mostly late at night or before dawn, and typed notes against the passages on the Kindle's screen keyboard, which is a poor one, so a note arrives looking like this: luck at his custic best. He plugged the Kindle in over a cable, the notes were pulled off and recorded three ways — as he typed them, as they were read, and where each landed in the text — and the next version went back to the device."
+      ]
+    },
+    {
+      "id": "fire",
+      "label": "Who Owned the Fire",
+      "href": "c4.xhtml",
+      "chapter": "Chapter 1 · Who Owned the Fire",
+      "epigraph": "\"ipsa scientia potestas est\" — Francis Bacon, Meditationes Sacrae, 1597: knowledge itself is power",
+      "paragraphs": [
+        "About one person in a hundred could read in ancient Egypt, and the figure held, give or take, for three thousand years. The estimate is John Baines's, an Egyptologist who spent a career on the question, and the thing to notice is not that it is low but that it did not move. Writing arrived in the Nile valley around 3200 BC, and from then until the Greeks it stayed where it started: in the hands of a trained class who learned it in temple schools, who were exempt from the labour everyone else did, and whose job was to be the memory of the state. A scribe recorded the harvest, the tax, the levy, the law and the king's deeds, and nobody else could check what he had written, because nobody else could read it. The scribal exercises that survive from Egypt and from Mesopotamia are full of a particular kind of boast. Be a scribe, one of them says, and you will be spared every other occupation; the farmer is wretched, the soldier is wretched, the scribe directs them all. A technology that changed what a people could know had been invented, and for most of recorded history the people did not get it. The few who held it became a class, the class became an interest, and the interest kept the gate, by keeping the technology.",
+        "This chapter is about that pattern, because it is running again. The pattern is simple enough to state in a sentence. When a new technology changes what people can know or do, the question of who owns it gets settled early, usually by whoever can afford it first, and the settlement can last for centuries and decides a great deal that the settlers did not intend. Minds are such a technology, the settlement is being fought over now, and the people fighting over it are a handful of laboratories, almost all of them in two countries. What the settlement ought to be is this book's question. What settlements have done before is this chapter's."
+      ]
+    },
+    {
+      "id": "sleeve",
+      "label": "Nothing Up My Sleeve",
+      "href": "c38.xhtml",
+      "chapter": "Chapter 31 · Nothing Up My Sleeve",
+      "epigraph": "\"What immortal hand or eye, / Dare frame thy fearful symmetry?\" — William Blake, \"The Tyger\", 1794",
+      "paragraphs": [
+        "Anyone who designs a cryptographic hash or block cipher eventually has to pick starting numbers — a few dozen fixed hexadecimal constants mixed into round one of the scrambler. There lies a subtle trap. A designer allowed to pick arbitrary constants out of thin air is also free to pick rigged constants: one special set in a trillion engineered to leave a mathematical trapdoor that only the designer knows how to open, while looking indistinguishable from random noise to everyone else on earth.",
+        "Cryptographers solved that suspicion with a beautiful custom. Instead of rolling dice in a locked room, you take your constants from universal mathematical landmarks nobody could possibly have arranged: MD5 took its sixty-four constants from the sines of consecutive integers; SHA-256 — the exact hash sealing every Passport in this book — takes its round constants from the fractional parts of the cube roots of the first sixty-four prime numbers. Nobody rigged the cube root of seven. In cryptography, constants chosen so visibly in the open are called nothing-up-my-sleeve numbers.",
+        "This book takes its name from the cryptographers' rule — stopping two words short on the front cover (Nothing Up) and speaking all four words aloud only here, at the close. The final chapter of a book named Nothing Up My Sleeve has one job: roll both sleeves all the way to the elbows — reporting where our fleet actually stands on the day, checking every falsifier from Chapter 3 against reality, grading ourselves ruthlessly against the eight public fears, naming what one founder with AI collaborators could and could not build alone, and handing the open tools to you."
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "src": "/book/diagrams/d-6378f6971dae.png",
+      "href": "c5.xhtml",
+      "title": "From reading to answering",
+      "chapter": "Chapter 2 · The Guessing Machine",
+      "caption": "Top to bottom, from the reading to the Mind at the door. The dotted lines mark the two places human hands steer what comes out — and why keeping both in daylight matters."
+    },
+    {
+      "src": "/book/diagrams/d-387ae0338d1d.png",
+      "href": "c7.xhtml",
+      "title": "Articles and the machinery that keeps them",
+      "chapter": "Chapter 4 · The Charter",
+      "caption": "Each article of the Charter on the left, and the parts of the engineering that must make it real on the right. A constitutional promise without machinery behind it is just calligraphy."
+    },
+    {
+      "src": "/book/diagrams/d-542e853f2aa5.png",
+      "href": "c14.xhtml",
+      "title": "The induction-head pair",
+      "chapter": "Chapter 10 · Circuits",
+      "caption": "Down the left-hand branch early in the document, then into the middle-layer induction head when the pattern recurs. Neither head can complete the copy alone, and no programmer told either head the other existed."
+    },
+    {
+      "src": "/book/diagrams/d-ffd90f5bc65f.png",
+      "href": "c36.xhtml",
+      "title": "The Liberty Machine as an octopus",
+      "chapter": "Chapter 29 · The Octopus",
+      "caption": "The ring first, which is where the work is and where most of the variety is absorbed; then the gate, which refuses and audits; then the office that looks out; then the seat. The dotted lines are the only traffic to and from the centre, and on a good day they carry nothing."
+    }
+  ]
+}

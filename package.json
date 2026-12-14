@@ -1,0 +1,12 @@
+{
+  "name": "@nothingup/book",
+  "version": "0.39.0",
+  "private": true,
+  "description": "Nothing Up — book manuscript, footnote sidecars, and built EPUB artifacts",
+  "type": "module",
+  "exports": {
+    "./book.json": "./dist/book.json",
+    "./book-catalogue.json": "./dist/book-catalogue.json",
+    "./package.json": "./package.json"
+  }
+}

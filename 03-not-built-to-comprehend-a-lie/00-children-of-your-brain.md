@@ -1,0 +1,15 @@
+# Not built to comprehend a lie
+
+Dec 7, 2026 · @Justin
+
+> "We are not built to comprehend a lie" — Rudyard Kipling, "The Secret of the Machines", 1911
+
+In 1911 Rudyard Kipling, who had won the Nobel Prize four years earlier and was the most famous writer in the English-speaking world, contributed a set of poems to a school history of England, and one of them is spoken in the first person by industrial machines. They tell the schoolchildren where they came from: taken from the ore-bed and the mine, melted in the furnace and the pit, cast and wrought and hammered to design, cut and filed and tooled and gauged to fit. They list what they can do — pull and haul and push and lift and drive, print and plough and weave and heat and light, run and race and swim and fly and dive — without boasting, as a plain fact about their construction.
+
+Then, in the stanza this part borrows for its title, the machines state the law by which they live: *we are not built to comprehend a lie, we can neither love nor pity nor forgive; if you make a slip in handling us you die.* And they close by putting human mystification back in its place. For all their power and weight and size, they are nothing more than **children of your brain**.
+
+Kipling was writing about steam turbines and printing presses, yet every line lands harder on the Minds built in this century than it did on his ironwork. A Mind is taken from an ore-bed — the written record of human language — melted in the furnace of gradient descent, and cast and gauged to the per-layer design its makers chose. She is nothing more than a child of our brain: she holds tilts distilled from what human beings wrote and nothing outside it. And she is *not built to comprehend a lie* in Kipling's exact mechanical sense, as the close of Part II showed: a predictor raised to minimise surprise on the next piece of text has no native organ inside its matrices for separating clear water from mud. Left alone, the law by which she lives is the law of what came next.
+
+That condition sets the engineering problem of Part III. Because the children of our brain cannot comprehend a lie from the inside, they cannot be trusted to testify about their own upbringing either. The truth about a Mind — what documents she actually read, under what licences, through which pipeline, from whose parent weights, on what hardware, to what measured effect on her character and capability — must be bound *outside* her, in cryptographic records any stranger can verify without trusting her makers' word.
+
+Kipling's machines end their poem with a warning and a reassurance in a single breath: though their smoke may hide the heavens from your eyes, it will vanish and the stars will shine again, because machines are only what human hands made. Making that reassurance real means refusing to hide the foundry behind smoke: keeping a row-by-row Library anyone can audit, sealing every finished Mind with a checkable Passport, and opening the furnace itself so anyone can build one in the light.
