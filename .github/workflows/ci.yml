@@ -1,0 +1,24 @@
+name: Book CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check Python build scripts syntax
+        run: python3 -m py_compile epub/build_epub.py epub/publish_site.py epub/make_cover.py
+      - name: Validate JSON artifacts and figures registry
+        run: |
+          python3 -c "import json, pathlib; [json.loads(p.read_text()) for p in pathlib.Path('.').glob('**/*.json') if 'node_modules' not in p.parts]"

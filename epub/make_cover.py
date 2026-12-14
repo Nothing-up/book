@@ -15,14 +15,25 @@ img = Image.new("RGB", (W, H), bg)
 d = ImageDraw.Draw(img)
 
 def font(size, bold=False, name=None, index=0):
+    font_dirs = (
+        "/System/Library/Fonts/Supplemental/",
+        "/System/Library/Fonts/",
+        "/usr/share/fonts/truetype/liberation/",
+        "/usr/share/fonts/truetype/dejavu/",
+    )
     if name:
-        for base in ("/System/Library/Fonts/Supplemental/", "/System/Library/Fonts/"):
+        for base in font_dirs:
             try:
                 return ImageFont.truetype(base + name, size, index=index)
             except OSError:
                 continue
-    for n, idx in ([("Baskerville.ttc", 4 if bold else 0), ("Georgia Bold.ttf" if bold else "Georgia.ttf", 0)]):
-        for base in ("/System/Library/Fonts/Supplemental/", "/System/Library/Fonts/"):
+    for n, idx in [
+        ("Baskerville.ttc", 4 if bold else 0),
+        ("Georgia Bold.ttf" if bold else "Georgia.ttf", 0),
+        ("LiberationSerif-Bold.ttf" if bold else "LiberationSerif-Regular.ttf", 0),
+        ("DejaVuSerif-Bold.ttf" if bold else "DejaVuSerif.ttf", 0),
+    ]:
+        for base in font_dirs:
             try:
                 return ImageFont.truetype(base + n, size, index=idx)
             except OSError:
@@ -128,7 +139,7 @@ if FULL_BLEED:
     d.line([(cx + 18, y), (cx + 190, y)], fill=brass, width=2)
     d.polygon([(cx, y - 6), (cx + 6, y), (cx, y + 6), (cx - 6, y)], fill=brass)
     y += 56
-    centred("FABLE", y, font(74, name="Baskerville.ttc", index=1), fill=ivory, tracking=16)
+    centred("GEMINI", y, font(74, name="Baskerville.ttc", index=1), fill=ivory, tracking=16)
     y += 96
     centred("with Justin Trollip, Head of Metaphors", y, font(44, name="Baskerville.ttc", index=0), fill=muted, tracking=2)
 else:
@@ -140,7 +151,7 @@ else:
     y += 50
     d.line([(600, y), (W - 600, y)], fill=rule, width=2)
     y += 50
-    y = centred("Fable", y, font(88, bold=True))
+    y = centred("Gemini", y, font(88, bold=True))
     y = centred("author", y + 6, font(44), fill=rule)
     y += 40
     y = centred("Justin Trollip", y, font(72, bold=True))

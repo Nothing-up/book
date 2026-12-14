@@ -1,0 +1,9 @@
+[project]
+name = "nothingup-book"
+version = "0.39.0"
+description = "Nothing Up manuscript, EPUB builder, and site publishing scripts"
+requires-python = ">=3.12"
+dependencies = [
+  "markdown>=3.7",
+  "pillow>=11.0",
+]

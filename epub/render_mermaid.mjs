@@ -9,14 +9,15 @@ const require = createRequire(join(process.cwd(), "package.json")); // resolve f
 const [mermaidPath, jobsPath] = process.argv.slice(2);
 const mermaidJs = readFileSync(mermaidPath, "utf8");
 const jobs = JSON.parse(readFileSync(jobsPath, "utf8"));
-// The store may hold more than one Playwright, and only one of them has its Chromium downloaded: try each.
+// Resolve Playwright from cwd (book/ or monorepo) and pnpm store if present.
 import { readdirSync } from "node:fs";
-const repo = join(process.cwd(), "..", "..", "..", "..");
-const candidates = ["@playwright/test"];
-try {
-  for (const d of readdirSync(join(repo, "node_modules", ".pnpm")).filter((n) => /^playwright@/.test(n)).sort().reverse())
-    candidates.push(join(repo, "node_modules", ".pnpm", d, "node_modules", "playwright"));
-} catch {}
+const candidates = ["playwright", "@playwright/test"];
+for (const base of [process.cwd(), join(process.cwd(), "..", "..", "..", "..")]) {
+  try {
+    for (const d of readdirSync(join(base, "node_modules", ".pnpm")).filter((n) => /^playwright@/.test(n)).sort().reverse())
+      candidates.push(join(base, "node_modules", ".pnpm", d, "node_modules", "playwright"));
+  } catch {}
+}
 let browser = null, lastError = null;
 for (const c of candidates) {
   try {

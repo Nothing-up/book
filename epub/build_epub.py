@@ -39,12 +39,9 @@ while argv and argv[0].startswith("--"):
 out, title, author, cover, *files = argv
 HERE = pathlib.Path(__file__).resolve().parent
 BOOK = next((pathlib.Path(f).resolve().parent for f in files if pathlib.Path(f).name == "book.md"), HERE.parent)
-# The mermaid renderer lives in the monorepo (packages/ui/apps/app). The book's canonical copy is in Thorp,
-# so look there last: $NUMS_MONOREPO, then the repo the book sits in, then a `monorepo` checkout beside it.
+# Standalone repo root (book/); optionally honour NUMS_MONOREPO for local mermaid/playwright lookup.
 import os
-REPO = next((r for r in (pathlib.Path(os.environ["NUMS_MONOREPO"]) if os.environ.get("NUMS_MONOREPO") else None,
-                         BOOK.parents[2], BOOK.parents[2].parent / "monorepo")
-             if r is not None and (r / "packages/ui/apps/app").is_dir()), BOOK.parents[2])
+REPO = pathlib.Path(os.environ["NUMS_MONOREPO"]).resolve() if os.environ.get("NUMS_MONOREPO") else BOOK
 md = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "toc"])
 fn_md = markdown.Markdown(extensions=["tables", "sane_lists"])
 MARKER = re.compile(r"\[\^([A-Za-z0-9-]+)\]")
@@ -178,14 +175,23 @@ def render_diagrams(blocks: dict[str, str]) -> None:
         return
     jobs_file = CACHE / "jobs.json"
     jobs_file.write_text(json.dumps(jobs))
-    mermaid_js = REPO / "node_modules/.pnpm/mermaid@11.12.3/node_modules/mermaid/dist/mermaid.min.js"
-    if not mermaid_js.exists():
-        found = sorted((REPO / "node_modules/.pnpm").glob("mermaid@*/node_modules/mermaid/dist/mermaid.min.js"))
-        if not found:
-            sys.exit("mermaid.min.js not found under node_modules/.pnpm; run pnpm install")
-        mermaid_js = found[-1]
+    mermaid_candidates = [
+        pathlib.Path(os.environ["MERMAID_JS"]) if os.environ.get("MERMAID_JS") else None,
+        REPO / "node_modules/mermaid/dist/mermaid.min.js",
+        BOOK / "node_modules/mermaid/dist/mermaid.min.js",
+    ]
+    mermaid_js = next((p for p in mermaid_candidates if p and p.exists()), None)
+    if mermaid_js is None:
+        for base in (REPO, BOOK):
+            found = sorted((base / "node_modules/.pnpm").glob("mermaid@*/node_modules/mermaid/dist/mermaid.min.js"))
+            if found:
+                mermaid_js = found[-1]
+                break
+    if mermaid_js is None:
+        sys.exit("mermaid.min.js not found (install mermaid or set MERMAID_JS)")
+    run_cwd = REPO / "packages/ui/apps/app" if (REPO / "packages/ui/apps/app").is_dir() else BOOK
     r = subprocess.run(["node", str(HERE / "render_mermaid.mjs"), str(mermaid_js), str(jobs_file)],
-                       cwd=REPO / "packages/ui/apps/app", capture_output=True, text=True)
+                       cwd=run_cwd, capture_output=True, text=True)
     sys.stderr.write(r.stderr)
     print(r.stdout.strip())
     if r.returncode != 0:
