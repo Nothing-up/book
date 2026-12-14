@@ -19,6 +19,24 @@ jobs:
           python-version: "3.12"
       - name: Check Python build scripts syntax
         run: python3 -m py_compile epub/build_epub.py epub/publish_site.py epub/make_cover.py
-      - name: Validate JSON artifacts and figures registry
+      - name: Validate JSON artifacts and catalogue integrity
         run: |
-          python3 -c "import json, pathlib; [json.loads(p.read_text()) for p in pathlib.Path('.').glob('**/*.json') if 'node_modules' not in p.parts]"
+          python3 - <<'PY'
+          import json, pathlib, sys
+
+          root = pathlib.Path(".")
+          for p in root.glob("**/*.json"):
+              if "node_modules" not in p.parts:
+                  json.loads(p.read_text(encoding="utf-8"))
+          cat_path = root / "dist" / "book-catalogue.json"
+          if cat_path.exists():
+              cat = json.loads(cat_path.read_text(encoding="utf-8"))
+              parts = cat.get("parts") or []
+              assert len(parts) >= 5, f"Expected >=5 book parts in catalogue, got {len(parts)}"
+              for d in cat.get("diagrams") or []:
+                  img = d.get("image") or d.get("file")
+                  if img and not (root / "dist" / img.lstrip("/")).exists() and not (root / "dist" / "diagrams" / pathlib.Path(img).name).exists():
+                      print(f"Missing diagram asset referenced in catalogue: {img}", file=sys.stderr)
+                      sys.exit(1)
+          print("Book scripts, JSON artifacts, and catalogue verified cleanly.")
+          PY
